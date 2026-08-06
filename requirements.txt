@@ -7,4 +7,5 @@ catboost
 xgboost
 Flask
 gunicorn
+dill==0.3.8
 -e .
